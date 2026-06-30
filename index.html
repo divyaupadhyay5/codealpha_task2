@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="gallery-page">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Image Gallery</h1>
+        <p>Explore categories, preview in a lightbox, and navigate smoothly with next/prev controls.</p>
+      </div>
+      <div class="category-bar" role="toolbar" aria-label="Image categories">
+        <button class="category-button active" data-category="all">All</button>
+        <button class="category-button" data-category="nature">Nature</button>
+        <button class="category-button" data-category="food">Food</button>
+      </div>
+    </section>
+
+    <section class="gallery-grid" aria-label="Image gallery">
+      <article class="gallery-item" data-category="nature">
+        <button class="image-card" data-index="0">
+          <img src="https://picsum.photos/id/1018/800/600" alt="Lush forest landscape" />
+          <div class="overlay">
+            <span>Forest</span>
+          </div>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="architecture">
+        <button class="image-card" data-index="1">
+          <img src="https://picsum.photos/id/1025/800/600" alt="Modern building architecture" />
+          <div class="overlay">
+            <span>Pet Animals</span>
+          </div>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="food">
+        <button class="image-card" data-index="2">
+          <img src="https://picsum.photos/id/1080/800/600" alt="Gourmet dish on a plate" />
+          <div class="overlay">
+            <span>Food</span>
+          </div>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="nature">
+        <button class="image-card" data-index="3">
+          <img src="https://picsum.photos/id/1039/800/600" alt="Mountain lake scene" />
+          <div class="overlay">
+            <span>Mountain</span>
+          </div>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="architecture">
+        <button class="image-card" data-index="4">
+          <img src="https://picsum.photos/id/1043/800/600" alt="City skyline at dusk" />
+          <div class="overlay">
+            <span>Skyline</span>
+          </div>
+        </button>
+      </article>
+      <article class="gallery-item" data-category="food">
+        <button class="image-card" data-index="5">
+          <img src="https://picsum.photos/id/1084/800/600" alt="Fresh fruit bowl" />
+          <div class="overlay">
+            <span>Animals</span>
+          </div>
+        </button>
+      </article>
+    </section>
+  </main>
+
+  <div class="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button class="lightbox-close" aria-label="Close preview">×</button>
+      <button class="lightbox-prev" aria-label="Previous image">‹</button>
+      <img class="lightbox-image" src="" alt="" />
+      <button class="lightbox-next" aria-label="Next image">›</button>
+      <div class="lightbox-actions">
+        <label>
+          Filter
+          <select id="filterSelect">
+            <option value="none">None</option>
+            <option value="grayscale(100%)">Grayscale</option>
+            <option value="sepia(80%)">Sepia</option>
+            <option value="contrast(130%)">Contrast</option>
+            <option value="saturate(150%)">Saturate</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
